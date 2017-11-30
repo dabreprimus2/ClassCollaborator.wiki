@@ -22,3 +22,11 @@ For eg. In Pace mobile app in the roster section if a student wants to contact h
 ***
 
 [Video Pitch](https://drive.google.com/open?id=13-S6u9LevwMe-8L8IPnQvjK3-bcxLtFs)
+
+***
+
+[Presentation Draft](https://docs.google.com/presentation/d/1Pb9zN1gXdcRaL0xlL6tz_NV6o4_zqzHq3UEt_gnp5gw/edit#slide=id.g2a0afd10f0_0_0)
+
+
+***
+
