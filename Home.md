@@ -1,0 +1,24 @@
+Welcome to the ClassCollaborator wiki!
+
+***
+Problem we are solving:
+
+When a Student(A) needs some help from his classmate(B) he/she doesn’t have contact details other than email id. But sometimes students don’t check often. So what if Student(A) is able to make a voice call or SMS directly without traditional phone number to classmate(B) within app based on user id.
+
+***
+
+**IDEA/SOLUTION**
+
+An app that lets classmates, contacts or people in rosters call each other with or without a traditional phone number. Enable 1:1 connections or multi-person voice chat.
+For eg. In Pace mobile app in the roster section if a student wants to contact his/her classmate without a traditional phone number via voice call or SMS, the student can use this service within app to call or text that classmate with reference of that classmate’s user id.
+
+***
+
+[Persona](https://drive.google.com/open?id=1oOIMx2qM8-dDBzz56NMAg2c12V8K1bHQ)
+
+***
+[Research](https://drive.google.com/file/d/15-0U8AKWMwUUJQh4IUnSF1zrRLLzZKQN/view)
+
+***
+
+[Video Pitch](https://drive.google.com/open?id=13-S6u9LevwMe-8L8IPnQvjK3-bcxLtFs)
