@@ -1,4 +1,4 @@
-Welcome to the ClassCollaborator wiki!
+![prototype0](https://drive.google.com/file/d/1SfdHgE1CQ3ryaEC4s_0M6lCSnaijMTpC/view)Welcome to the ClassCollaborator wiki!
 
 ***
 Problem we are solving:
