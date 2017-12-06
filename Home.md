@@ -11,6 +11,7 @@ When a Student(A) needs some help from his classmate(B) he/she doesn’t have co
 
 An app that lets classmates, contacts or people in rosters call each other with or without a traditional phone number. Enable 1:1 connections or multi-person voice chat.
 For eg. In Pace mobile app in the roster section if a student wants to contact his/her classmate without a traditional phone number via voice call or SMS, the student can use this service within app to call or text that classmate with reference of that classmate’s user id.
+Along with the student name, an a message and call icon will come. You do not need to have his/her contact number for reaching that student/staff. When you click on the icon, a messaging window will open through which you can directly contact the other person and chat.
 
 ***
 
