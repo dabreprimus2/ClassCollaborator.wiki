@@ -34,3 +34,5 @@ Along with the student name, an a message and call icon will come. You do not ne
 Prototype
 An image created in Photoshop
 [Prototype](https://drive.google.com/file/d/1SfdHgE1CQ3ryaEC4s_0M6lCSnaijMTpC/view)
+
+![To check](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiVkIrh2PbXAhVJGt8KHQJSChQQjRwIBw&url=https%3A%2F%2Fwww.flaticon.com%2Ffree-icon%2Fsms-of-surveillance-system_36449&psig=AOvVaw1cjqql-vDUhN-pRjnBNs8N&ust=1512694626489136)
