@@ -33,5 +33,4 @@ Along with the student name, an a message and call icon will come. You do not ne
 ***
 Prototype
 An image created in Photoshop
-![](https://drive.google.com/file/d/1SfdHgE1CQ3ryaEC4s_0M6lCSnaijMTpC/view)
 [Prototype](https://drive.google.com/file/d/1SfdHgE1CQ3ryaEC4s_0M6lCSnaijMTpC/view)
