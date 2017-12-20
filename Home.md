@@ -27,7 +27,7 @@ Along with the student name, an a message and call icon will come. You do not ne
 
 ***
 
-[Presentation Draft](https://docs.google.com/presentation/d/1Pb9zN1gXdcRaL0xlL6tz_NV6o4_zqzHq3UEt_gnp5gw/edit#slide=id.g2a0afd10f0_0_0)
+[Presentation Draft](https://drive.google.com/drive/my-drive)
 
 
 ***
